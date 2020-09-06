@@ -11,3 +11,5 @@ SIM7080G Module LPWA Wireless Solutions | SIMCom Wireless Solutions Co.,Ltd.
 
 **参考となるページLink**  
   
+LTE-Mのカテゴリーについての解説があります。  
+[LTE-M概要](https://qiita.com/pocket8137/items/8a740584d95cc8520b40)  
