@@ -8,3 +8,6 @@ SIMCom Wireless Solutions - Wireless Modules and Solutions Supplier
   
 SIM7080G Module LPWA Wireless Solutions | SIMCom Wireless Solutions Co.,Ltd.  
 [https://www.simcom.com/product/SIM7080G.html](https://www.simcom.com/product/SIM7080G.html)  
+
+**参考となるページLink**  
+  
