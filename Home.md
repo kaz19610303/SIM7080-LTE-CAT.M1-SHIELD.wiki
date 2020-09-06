@@ -1,6 +1,6 @@
 Welcome to the SIM7080-LTE-CAT.M1-SHIELD wiki!
   
-**SIM7080 や LTE Cat.M1 に関する情報を集めてみました。**  
+**SIM7080 や LTE Cat.M1 に関する情報を集めてみました**  
   
    
 **SIMCOM社の公式ページLink**  
